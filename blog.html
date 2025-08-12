@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce website</title>
+    <link rel="stylesheet" href="style.css"></link>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" ></link>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav>
+        <img src="img/logo.svg">
+        <div class="navigation">
+            <ul>
+                <i id="menu-close" class="fas fa-times"></i>
+                <li><a  href="index.html">Home</a></li>
+                <li><a  href="about.html">About</a></li>
+                <li><a class="active" href="Blog.html">Blog</a></li>
+                <li><a href="Course.html">Courses</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+            <img id="menu-btn" src="img/menu.png">
+
+        </div>
+    </nav>
+
+    <section id="about-home">
+        <h2>Blog/</h2>
+
+    </section>
+
+    <section id="blog-container">
+        <div class="blogs">
+            <div class="post">
+                <img src="img/b1.jpg" alt="">
+                <h3>Learn Web Developement in Easiest Way</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima voluptatum nihil assumenda delectus quae adipisci est illum! Asperiores similique nihil architecto beatae omnis ducimus? Dolorum adipisci assumenda magnam quod nihil!</p>
+               
+            </div>
+        
+            <div class="post">
+                <img src="img/b2.jpg" alt="">
+                <h3>Learn Web Developement in Easiest Way</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima voluptatum nihil assumenda delectus quae adipisci est illum! Asperiores similique nihil architecto beatae omnis ducimus? Dolorum adipisci assumenda magnam quod nihil!</p>
+                
+            </div>
+            <div class="post">
+                <img src="img/b3.jpg" alt="">
+                <h3>Learn Web Developement in Easiest Way</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima voluptatum nihil assumenda delectus quae adipisci est illum! Asperiores similique nihil architecto beatae omnis ducimus? Dolorum adipisci assumenda magnam quod nihil!</p>
+               
+            </div>
+            <div class="post">
+                <img src="img/b4.png" alt="">
+                <h3>Learn Web Developement in Easiest Way</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima voluptatum nihil assumenda delectus quae adipisci est illum! Asperiores similique nihil architecto beatae omnis ducimus? Dolorum adipisci assumenda magnam quod nihil!</p>
+               
+            </div>
+        </div>
+        <div class="cate">
+            <h2>Categories</h2>
+            <hr>
+            <a href="#">Web Developement</a>
+            <hr>
+            <a href="#">Web Design</a>
+            <hr>
+            <a href="#">App Developement</a>
+            <hr>
+            <a href="#">Frontend Web</a>
+            <hr>
+            <a href="#">Python programing</a>
+            <hr>
+            <a href="#">Javascript Hack</a>
+            <hr>
+        </div>
+    </section>
+
+    
+
+
+
+    <footer>
+        <div class="footer-col">
+            <h3>Top Products</h3>
+            <li>Manage Reputation</li>
+            <li>Power Tools</li>
+            <li>Managed Websites</li>
+            <li>Marketing Service</li>
+        </div>
+           <div class="footer-col">
+            <h3>Quik Links</h3>
+            <li>Job</li>
+            <li>Brand Assets</li>
+            <li>Investors Relations</li>
+            <li>Terms of Service</li>
+        </div>
+           <div class="footer-col">
+            <h3>Features</h3>
+            <li>Manage Reputation</li>
+            <li>Power Tools</li>
+            <li>Managed Websites</li>
+            <li>Marketing Service</li>
+        </div>
+           <div class="footer-col">
+            <h3>Resources</h3>
+            <li>Guides</li>
+            <li>Research</li>
+            <li>Experts</li>
+            <li>Marketing Service</li>
+        </div>
+        <div class="footer-col">
+            <h3>Newsletter</h3>
+            <p>You can trust us.We only send promo offers,</p>
+            <div class="subscribe">
+                <input type="text" placeholder="Your Email Address">
+                <a href="#" class="yellow">SUBSCRIBE</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+    // When clicking #menu-open, show the menu
+    $('#menu-btn').click(function() {
+        $('nav .navigation ul').addClass('active');
+    });
+
+    // When clicking #menu-close, hide the menu
+    $('#menu-close').click(function() {
+        $('nav .navigation ul').removeClass('active');
+    });
+</script>
+
+    
+</body>
+</html>
